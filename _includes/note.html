@@ -1,0 +1,14 @@
+<span class="note"><span class="note-on" role="button" tabindex="0" aria-expanded="false">{{ include.on }}<span class="note-mark" aria-hidden="true"></span></span><span class="note-text" role="note"><span class="note-body"><span class="note-paren"> (</span>{{ include.text }}<span class="note-paren">)</span></span></span></span>
+{%- comment -%}
+  A note that opens under the line when the reader points at, taps or focuses a word.
+  Use it inside a sentence in a post:
+
+    ... and that stop is {% include note.html on="expensive" text="[NIST estimates](https://doi.org/...) that ..." %}.
+
+  on    the word or short phrase the note hangs on
+  text  the note itself; Markdown links work
+
+  Without styles (feed readers, reader mode) the note reads as a parenthesis after the word.
+  Keep the markup above on one line, and keep the dashes in the comment tags:
+  they stop a stray space from appearing before the punctuation that follows the note.
+{%- endcomment -%}
