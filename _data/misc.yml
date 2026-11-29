@@ -61,8 +61,10 @@
       when: "2026"
     - title: Yamamura Service and Leadership Award
       detail: Northeastern University
+      when: "2025"
     - title: Outstanding Master's Student Leadership Award
       detail: Northeastern University
+      when: "2022"
 
 - title: Courses taught
   entries:
@@ -83,3 +85,4 @@
       when: "2025"
     - title: Reviewer
       detail: Institute of Industrial and Systems Engineers (IISE); IEEE International Conference on Automation Science and Engineering
+

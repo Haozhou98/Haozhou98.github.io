@@ -12,6 +12,6 @@ Condition monitoring is how the warning signs are caught early enough for mainte
 
 Key takeaways:
 
-- *Condition monitoring is* a health checkup for machines.
-- *Condition monitoring works in* three steps: data acquisition (collect sensor data), diagnosis (work out what is wrong) and prognosis (estimate how long the machine has left).
-- *With condition monitoring applied,* machine faults are caught early enough to repair before an unplanned stop.
+- Condition monitoring is a health checkup for machines.
+- Condition monitoring works in three steps: data acquisition (collect sensor data), diagnosis (work out what is wrong) and prognosis (estimate how long the machine has left).
+- With condition monitoring applied, machine faults are caught early enough to repair before an unplanned stop.

@@ -6,7 +6,7 @@ photo_alt: Hal giving a conference talk, seen from the back of the room
 ---
 I try to tell when machines are about to break, in a way engineers can trust.
 
-I'm a PhD candidate in industrial engineering at Northeastern, working on condition monitoring for critical energy equipment. Mostly that means building failure predictors that can explain themselves and are cheap enough to actually run.
+I'm a PhD candidate in industrial engineering at Northeastern, working on [condition monitoring](/writing/what-condition-monitoring-is/) for industry equipment.
 
 I also teach data mining and manufacturing labs.
 
