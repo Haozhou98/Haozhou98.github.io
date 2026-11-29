@@ -39,7 +39,15 @@ Section headings are `##`. Code blocks and Markdown tables are styled as they ar
 {% include figure.html src="/assets/images/posts/example.png" alt="What the image shows" caption="What the reader should notice." %}
 ```
 
-Add `published: false` to keep a post out of the site while drafting. `_posts/2026-11-26-layout-test.md` is such a draft; it shows every element of the post layout.
+For a note that opens under the line when the reader points at, taps or tabs to a word (a source, a figure, an aside), write the include inside the sentence, in place of the word:
+
+```liquid
+... and that stop is {% include note.html on="expensive" text="[NIST estimates](https://doi.org/...) that ..." %}.
+```
+
+`on` is the word or short phrase the note hangs on; `text` is the note, and Markdown links work in it. Inside `text`, write a double quote as `\"`. The note's look is the `.note-` lines in `assets/css/site.css`; its tap and keyboard behavior is `assets/js/notes.js`, which loads only on posts that have a note.
+
+Add `published: false` to keep a post out of the site while drafting.
 
 Paper and code links for the two posts that have code:
 

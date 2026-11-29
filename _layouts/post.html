@@ -16,3 +16,6 @@ layout: default
     <a class="quiet back" href="{{ '/writing/' | relative_url }}">Back to Writing</a>
   </footer>
 </article>
+{%- if content contains 'class="note"' %}
+<script src="{{ '/assets/js/notes.js' | relative_url }}" defer></script>
+{%- endif %}
