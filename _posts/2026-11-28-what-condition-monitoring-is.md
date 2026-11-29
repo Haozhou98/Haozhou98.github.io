@@ -8,7 +8,11 @@ Machines, like people, have a life cycle. People who get regular checkups and fo
 
 Condition monitoring is how the warning signs are caught early enough for maintenance to prevent the stop. It often takes three steps.
 
-*Data acquisition.* Collect health-related data from the machine, usually through sensors that take its "pulse" by measuring signals such as vibration and electrical current. On a wind turbine, that could be a vibration sensor on the gearbox. *Diagnosis.* Translate the processed data into a reading of the machine's health. The vibration pattern might show that one bearing in the gearbox has a damaged ring. *Prognosis.* Estimate how the fault will develop and how long the machine has left. Prognosis results can tell engineers whether the bearing can run until the next scheduled maintenance. Technically speaking, condition monitoring covers the first two steps. With prognosis added, the full workflow is called prognostics and health management (PHM).
+*Data acquisition.* Collect health-related data from the machine, usually through sensors that take its "pulse" by measuring signals such as vibration and electrical current. On a wind turbine, that could be a vibration sensor on the gearbox. 
+
+*Diagnosis.* Translate the processed data into a reading of the machine's health. The vibration pattern might show that one bearing in the gearbox has a damaged ring. 
+
+*Prognosis.* Estimate how the fault will develop and how long the machine has left. Prognosis results can tell engineers whether the bearing can run until the next scheduled maintenance. Technically speaking, condition monitoring covers the first two steps. With prognosis added, the full workflow is called prognostics and health management (PHM).
 
 Key takeaways:
 
