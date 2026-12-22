@@ -15,6 +15,8 @@ Both have workable answers, starting with the second.
 
 On accountability, the key is to quarantine LLM agents from the decision. LLM agents build the scaffolding, such as tools that make it easy for engineers to get at the product's data, analyze it, and draw conclusions from it. Engineers may not need to know how the scaffolding works inside; they just need to be able to check what it produces.
 
-For example, if LLM agents build a data workbench, keep a copy of the vendor's export beside it. When the workbench draws a figure, an engineer can redraw it from that copy with a script of their own and compare
+For example, if LLM agents build a data workbench, keep a copy of the vendor's export beside it. When the workbench draws a figure, an engineer can redraw it from that copy with a script of their own and compare.
 
-On the first objection: even when no machine in the pilot is faulty, the product can still be tested by looking for spurious linear correlations in its data. The premise is that a health reading should change *mainly* because the machine's health changes. For example, the operating conditions (how the machine is being run) and the environmental conditions (its surroundings) change as well. If the health reading of a healthy machine rises and falls with either of them, that could be a warning sign, and the product's claims would deserve a closer look.
+On the first objection: even when no machine in the pilot is faulty, the product can still be tested by looking for spurious linear correlations in its data. The premise is that a health reading should change *mainly* because the machine's health changes.
+
+For example, the operating conditions (how the machine is being run) and the environmental conditions (its surroundings) change as well. If the health reading of a healthy machine rises and falls with either of them, that could be a warning sign, and the product's claims would deserve a closer look.
